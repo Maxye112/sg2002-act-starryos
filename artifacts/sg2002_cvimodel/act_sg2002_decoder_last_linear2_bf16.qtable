@@ -1,0 +1,10 @@
+# ACT SG2002 mixed quantization table
+# chip: cv181x
+# strategy: decoder_last_linear2_bf16
+# default deployment mode: INT8
+# sensitive layers kept as: BF16
+# op_name   quantize_mode
+/decoder/layers.3/linear2/Add_output_0_Add BF16
+/decoder/layers.3/Add_5_output_0_Add BF16
+/decoder/norm/LayerNormalization_output_0_LayerNormalization BF16
+action_Add BF16

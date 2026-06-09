@@ -1,0 +1,30 @@
+# Build products
+**/target/
+deploy/cpp_cvi_sg2002/build-*/
+dist/
+
+# Editor / OS
+.DS_Store
+*.swp
+*~
+*:Zone.Identifier
+*.bak
+*.log
+
+# Regenerable / excluded from repo
+kernel/
+toolchains/
+artifacts/**/calib_npz/
+artifacts/export_intermediates/
+artifacts/sg2002_cvimodel_test/
+artifacts/sg2002_cvimodel_tpu_pp/
+*.layer_group_cache.json
+*.layer_group_config.json
+*_cv181x_*_final.mlir
+*_cv181x_*_tpu.mlir
+/act_sg2002_*
+/act_sg2002_tpu_pp_*
+
+# VPSS / TPU-PP experimental line (not part of task deliverable)
+deploy/vpss_test/
+docs/VPSS.md

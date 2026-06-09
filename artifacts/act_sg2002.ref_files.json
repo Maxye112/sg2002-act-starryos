@@ -1,0 +1,28 @@
+{
+  "version": "v1.28.1-20260429",
+  "files": {
+    "origin_model": {
+      "path": "../proj57/artifacts/onnx_quant/act_finetuned_fp32.onnx",
+      "last_modify": 1780231668.515077
+    },
+    "origin_mlir": {
+      "path": "artifacts/sg2002_cvimodel/act_sg2002_origin.mlir",
+      "last_modify": 1780661734.3389726
+    },
+    "top_mlir": {
+      "path": "artifacts/sg2002_cvimodel/act_sg2002.mlir",
+      "last_modify": 1780661734.8431678
+    },
+    "mlir_input": {
+      "path": "act_sg2002_in_f32.npz",
+      "last_modify": 1780661735.0081773
+    },
+    "top_output": {
+      "path": "act_sg2002_ref_outputs.npz",
+      "last_modify": 1780661735.4573696
+    }
+  },
+  "commands": {
+    "transform_cmd": "/home/sakura/OSproj57/.conda-tpu-mlir/lib/python3.10/site-packages/tpu_mlir/python/tools/model_transform.py --model_name act_sg2002 --model_def /home/sakura/OSproj57/proj57/artifacts/onnx_quant/act_finetuned_fp32.onnx --input_shapes [[1,3,224,224],[1,2],[1,32]] --output_names action --test_input /home/sakura/OSproj57/act-starryos-qemu-infer/artifacts/sg2002_cvimodel/calib_npz/calib_0000.npz --test_result /home/sakura/OSproj57/act-starryos-qemu-infer/artifacts/sg2002_cvimodel/act_sg2002_top_outputs.npz --mlir /home/sakura/OSproj57/act-starryos-qemu-infer/artifacts/sg2002_cvimodel/act_sg2002.mlir"
+  }
+}
